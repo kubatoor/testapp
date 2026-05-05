@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: testapp
+  datasource:
+    url: jdbc:postgresql://localhost:5432/testapp
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD:postgres}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+  flyway:
+    enabled: true
+
+server:
+  port: 8080

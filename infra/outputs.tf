@@ -1,0 +1,9 @@
+output "backend_url"              { value = "http://${module.backend.alb_dns_name}" }
+output "frontend_url"             { value = "https://${module.frontend.cloudfront_domain_name}" }
+output "ecr_repository_url"       { value = module.backend.ecr_repository_url }
+output "ecs_cluster_name"         { value = module.backend.ecs_cluster_name }
+output "ecs_service_name"         { value = module.backend.ecs_service_name }
+output "s3_bucket_name"           { value = module.frontend.s3_bucket_name }
+output "cloudfront_dist_id"       { value = module.frontend.cloudfront_dist_id }
+output "backend_deploy_role_arn"  { value = module.cicd.backend_deploy_role_arn }
+output "frontend_deploy_role_arn" { value = module.cicd.frontend_deploy_role_arn }

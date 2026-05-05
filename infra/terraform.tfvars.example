@@ -1,0 +1,17 @@
+project_name   = "my-app"
+environment    = "prod"
+aws_region     = "us-east-1"
+aws_account_id = "123456789012"
+github_org     = "your-github-username"
+github_repo    = "my-app"
+
+# Database
+db_instance_class = "db.t3.micro"
+multi_az          = false        # set true for production
+
+# ECS
+container_port    = 8080
+cpu               = 256
+memory            = 512
+desired_count     = 1
+health_check_path = "/actuator/health"
